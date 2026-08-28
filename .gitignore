@@ -1,0 +1,27 @@
+# Secrets — never commit real database credentials
+config/db.credentials.php
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
+
+# Build/deploy artifacts
+mbsoft-deploy.zip
+
+# Dependencies (if any are added later)
+node_modules/
+vendor/
+
+# Claude Code local session settings
+.claude/settings.local.json
+
+# Unrelated files that live in this folder on disk but aren't part of the site
+/Parcel & Cargo Booking Rates/

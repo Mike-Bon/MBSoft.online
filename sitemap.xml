@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url><loc>https://mbsoft.online/index.php</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+    <url><loc>https://mbsoft.online/services.php</loc><changefreq>weekly</changefreq><priority>0.9</priority></url>
+    <url><loc>https://mbsoft.online/services/pos-systems.php</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+    <url><loc>https://mbsoft.online/services/accounting-software.php</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+    <url><loc>https://mbsoft.online/services/hr-management.php</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+    <url><loc>https://mbsoft.online/services/inventory-management.php</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+    <url><loc>https://mbsoft.online/services/websites-landing-pages.php</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+    <url><loc>https://mbsoft.online/services/web-mobile-apps.php</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+    <url><loc>https://mbsoft.online/our-work.php</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+    <url><loc>https://mbsoft.online/contact.php</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+    <url><loc>https://mbsoft.online/privacy-policy.php</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+    <url><loc>https://mbsoft.online/terms-conditions.php</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+</urlset>

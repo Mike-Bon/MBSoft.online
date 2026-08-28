@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /config/
+Disallow: /sql/
+Disallow: /includes/
+
+Sitemap: https://mbsoft.online/sitemap.xml

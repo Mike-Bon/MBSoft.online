@@ -53,4 +53,3 @@ $nav_items = [
 </div>
 
 <main id="main">
-<!-- git-auto-deploy-verification-marker -->

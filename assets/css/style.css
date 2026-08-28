@@ -225,6 +225,14 @@ p { color: var(--gray); }
 
 .nav-actions { display: flex; align-items: center; gap: 18px; }
 .nav-cta { display: none; }
+.nav-login {
+  display: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--gray);
+  transition: color var(--transition);
+}
+.nav-login:hover { color: var(--gold); }
 
 .nav-toggle {
   display: inline-flex;
@@ -262,6 +270,7 @@ p { color: var(--gray); }
 @media (min-width: 1024px) {
   .nav-links { display: flex; }
   .nav-cta { display: inline-flex; }
+  .nav-login { display: inline-flex; }
   .nav-toggle { display: none; }
   .mobile-menu { display: none; }
 }

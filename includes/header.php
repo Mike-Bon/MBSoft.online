@@ -37,6 +37,7 @@ $nav_items = [
         </nav>
 
         <div class="nav-actions">
+            <a href="<?= htmlspecialchars($SITE['app_url']) ?>" class="nav-login">Client Login</a>
             <a href="/contact.php" class="btn btn-primary nav-cta">Book a Free Consultation</a>
             <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
                 <?= mb_icon('menu') ?>
@@ -49,6 +50,7 @@ $nav_items = [
     <?php foreach ($nav_items as $key => $item): ?>
         <a href="<?= $item['href'] ?>" <?= $active === $key ? 'aria-current="page"' : '' ?>><?= $item['label'] ?></a>
     <?php endforeach; ?>
+    <a href="<?= htmlspecialchars($SITE['app_url']) ?>">Client Login</a>
     <a href="/contact.php" class="btn btn-primary btn-block">Book a Free Consultation</a>
 </div>
 

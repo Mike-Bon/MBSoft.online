@@ -8,6 +8,7 @@ $SITE = [
     'name'        => 'MBSoft',
     'tagline'     => 'Software & Website Developers',
     'domain'      => 'https://mbsoft.online',
+    'app_url'     => 'https://app.mbsoft.online',
     'phone'       => '+63 917 876 3363',
     'phone_href'  => '+639178763363',
     'email'       => 'mb_dev@mbsoft.online',

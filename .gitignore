@@ -1,5 +1,6 @@
-# Secrets — never commit real database credentials
+# Secrets — never commit real credentials
 config/db.credentials.php
+config/crm.credentials.php
 
 # OS
 .DS_Store

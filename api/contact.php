@@ -11,6 +11,7 @@ header('Content-Type: application/json; charset=utf-8');
 
 require __DIR__ . '/../config/data.php';
 require __DIR__ . '/../config/db.php';
+require __DIR__ . '/../includes/crm.php';
 
 function mb_respond(bool $success, string $message, int $status = 200): void
 {
@@ -89,10 +90,28 @@ try {
         ':user_agent'   => substr($_SERVER['HTTP_USER_AGENT'] ?? '', 0, 255),
     ]);
 
-    // Hook point for future integrations (transactional email, CRM sync, Slack alert, etc.):
-    // mb_notify_new_lead($pdo->lastInsertId());
+    // Respond to the visitor immediately, then forward to the CRM in the
+    // background — the form never waits on the CRM being reachable.
+    http_response_code(200);
+    echo json_encode([
+        'success' => true,
+        'message' => 'Thank you, ' . explode(' ', $name)[0] . ' — your message has been sent. Our team will reach out within one business day.',
+    ]);
+    if (function_exists('fastcgi_finish_request')) {
+        fastcgi_finish_request();
+    }
 
-    mb_respond(true, 'Thank you, ' . explode(' ', $name)[0] . ' — your message has been sent. Our team will reach out within one business day.');
+    mb_forward_lead_to_crm([
+        'name'         => $name,
+        'company'      => $company,
+        'email'        => $email,
+        'phone'        => $phone,
+        'industry'     => $industry,
+        'project_type' => $projectType,
+        'budget_range' => $budget,
+        'message'      => $message,
+    ]);
+    exit;
 } catch (PDOException $e) {
     error_log('MBSoft lead insert failed: ' . $e->getMessage());
     mb_respond(false, 'We could not save your message right now. Please email us directly at ' . ($SITE['email'] ?? 'mb_dev@mbsoft.online') . '.', 500);

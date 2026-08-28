@@ -31,6 +31,7 @@
                     <li><a href="/services.php">Services</a></li>
                     <li><a href="/our-work.php">Our Work</a></li>
                     <li><a href="/contact.php">Get in Touch</a></li>
+                    <li><a href="<?= htmlspecialchars($SITE['app_url']) ?>">Client Login</a></li>
                 </ul>
             </div>
 
